@@ -12,7 +12,7 @@ X-PUBLISHED-TTL:PT1440M
 BEGIN:VTIMEZONE
 TZID:Asia/Taipei
 BEGIN:STANDARD
-DTSTART:20260324T140000Z
+DTSTART:20260324T000000Z
 TZOFFSETFROM:+0800
 TZOFFSETTO:+0800
 END:STANDARD
@@ -20,31 +20,32 @@ END:VTIMEZONE
 BEGIN:VTIMEZONE
 TZID:UTC
 BEGIN:STANDARD
-DTSTART:20260305T071536Z
+DTSTART:20260306T151108Z
 TZOFFSETFROM:+0000
 TZOFFSETTO:+0000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:raid-day-december-2026
-DTSTAMP:20261130T071536Z
-SUMMARY:[團體戰日] 團體戰日
-DESCRIPTION:開始時間 14:00，結束時間 17:00。\n\n英文原名：Ra
- id Day\n\nhttps://leekduck.com/events/raid-day-december-2026/
-URL:https://leekduck.com/events/raid-day-december-2026/
-IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/events-default-i
- mg.jpg
-DTSTART;TZID=Asia/Taipei:20261219T140000
-DTEND;TZID=Asia/Taipei:20261219T170000
+UID:clone-special-raid-day-2026
+DTSTAMP:20261201T151108Z
+SUMMARY:[團體戰日] 團體戰日：Clone Special
+DESCRIPTION:開始時間 00:00，結束時間 23:59。\n\n英文原名：Cl
+ one Special Raid Day\n\nhttps://leekduck.com/events/clone-special-raid-day
+ -2026/
+URL:https://leekduck.com/events/clone-special-raid-day-2026/
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/article-images/2
+ 026/2026-12-19-clone-special-raid-day-2026/clone-special-raid-day-2026.jpg
+DTSTART;TZID=Asia/Taipei:20261219T000000
+DTEND;TZID=Asia/Taipei:20261219T235900
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[團體戰日] 團體戰日
+DESCRIPTION:[團體戰日] 團體戰日：Clone Special
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:super-mega-raid-day-january-2027
-DTSTAMP:20261130T071536Z
+DTSTAMP:20261201T151108Z
 SUMMARY:[團體戰日] 超級進化團體戰日
 DESCRIPTION:開始時間 14:00，結束時間 17:00。\n\n英文原名：Su
  per Mega Raid Day\n\nhttps://leekduck.com/events/super-mega-raid-day-janua
@@ -62,7 +63,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:super-mega-raid-day-january-30-2027
-DTSTAMP:20261130T071536Z
+DTSTAMP:20261201T151108Z
 SUMMARY:[團體戰日] 超級進化團體戰日
 DESCRIPTION:開始時間 14:00，結束時間 17:00。\n\n英文原名：Su
  per Mega Raid Day\n\nhttps://leekduck.com/events/super-mega-raid-day-janua
@@ -80,7 +81,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:raid-day-february-2027
-DTSTAMP:20261130T071536Z
+DTSTAMP:20261201T151108Z
 SUMMARY:[團體戰日] 團體戰日
 DESCRIPTION:開始時間 14:00，結束時間 17:00。\n\n英文原名：Ra
  id Day\n\nhttps://leekduck.com/events/raid-day-february-2027/
