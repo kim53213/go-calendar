@@ -12,7 +12,7 @@ X-PUBLISHED-TTL:PT1440M
 BEGIN:VTIMEZONE
 TZID:Asia/Taipei
 BEGIN:STANDARD
-DTSTART:20260602T000000Z
+DTSTART:20260602T100000Z
 TZOFFSETFROM:+0800
 TZOFFSETTO:+0800
 END:STANDARD
@@ -20,21 +20,22 @@ END:VTIMEZONE
 BEGIN:VTIMEZONE
 TZID:UTC
 BEGIN:STANDARD
-DTSTART:20260307T205305Z
+DTSTART:20260309T003243Z
 TZOFFSETFROM:+0000
 TZOFFSETTO:+0000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:pokemon-go-tour-alola-kaohsiung-2027
-DTSTAMP:20261202T205305Z
+DTSTAMP:20261204T003243Z
 SUMMARY:[Tour] Pokémon GO Tour：阿羅拉 - 高雄 2027
-DESCRIPTION:開始時間 00:00，結束時間 23:59。\n\n英文原名：Po
+DESCRIPTION:開始時間 09:00，結束時間 17:00。\n\n英文原名：Po
  kémon GO Tour: Alola - Kaohsiung 2027\n\nhttps://leekduck.com/events/poke
  mon-go-tour-alola-kaohsiung-2027/
 URL:https://leekduck.com/events/pokemon-go-tour-alola-kaohsiung-2027/
-IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/events-default-i
- mg.jpg
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/article-images/2
+ 027/2027-02-19-pokemon-go-tour-alola-kaohsiung-2027/pokemon-go-tour-alola-
+ kaohsiung-2027.jpg
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270222
 BEGIN:VALARM
@@ -44,16 +45,38 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:ultra-night-pokemon-go-tour-alola-kaohsiung-2027
+DTSTAMP:20261204T003243Z
+SUMMARY:[Tour] Ultra Night at Pokémon GO Tour：阿羅拉 - 高雄 2027
+DESCRIPTION:開始時間 17:00，結束時間 19:00。\n\n英文原名：Ul
+ tra Night at Pokémon GO Tour: Alola - Kaohsiung 2027\n\nhttps://leekduck.
+ com/events/ultra-night-pokemon-go-tour-alola-kaohsiung-2027/
+URL:https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-kaohsiung
+ -2027/
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/article-images/2
+ 027/2027-02-19-ultra-night-pokemon-go-tour-alola-kaohsiung-2027/ultra-nigh
+ t-pokemon-go-tour-alola-kaohsiung-2027.jpg?v=1
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270222
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[Tour] Ultra Night at Pokémon GO Tour：阿羅拉 - 高雄 202
+ 7
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:pokemon-go-tour-alola-los-angeles-2027
-DTSTAMP:20261202T205305Z
+DTSTAMP:20261204T003243Z
 SUMMARY:[Tour] Pokémon GO Tour：阿羅拉 - 洛杉磯 2027
-DESCRIPTION:開始時間 16:00，結束時間 15:59。\n\n英文原名：Po
+DESCRIPTION:開始時間 01:00，結束時間 09:00。\n\n英文原名：Po
  kémon GO Tour: Alola - Los Angeles 2027\n\nhttps://leekduck.com/events/po
  kemon-go-tour-alola-los-angeles-2027/
 URL:https://leekduck.com/events/pokemon-go-tour-alola-los-angeles-2027/
-IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/events-default-i
- mg.jpg
-DTSTART;VALUE=DATE:20270219
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/article-images/2
+ 027/2027-02-19-pokemon-go-tour-alola-los-angeles-2027/pokemon-go-tour-alol
+ a-los-angeles-2027.jpg
+DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270223
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -62,17 +85,39 @@ TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:ultra-night-pokemon-go-tour-alola-los-angeles-2027
+DTSTAMP:20261204T003243Z
+SUMMARY:[Tour] Ultra Night at Pokémon GO Tour：阿羅拉 - 洛杉磯 2027
+DESCRIPTION:開始時間 10:00，結束時間 12:00。\n\n英文原名：Ul
+ tra Night at Pokémon GO Tour: Alola - Los Angeles 2027\n\nhttps://leekduc
+ k.com/events/ultra-night-pokemon-go-tour-alola-los-angeles-2027/
+URL:https://leekduck.com/events/ultra-night-pokemon-go-tour-alola-los-angel
+ es-2027/
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/article-images/2
+ 027/2027-02-19-ultra-night-pokemon-go-tour-alola-los-angeles-2027/ultra-ni
+ ght-pokemon-go-tour-alola-los-angeles-2027.jpg?v=1
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270223
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[Tour] Ultra Night at Pokémon GO Tour：阿羅拉 - 洛杉磯 
+ 2027
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:pokemon-go-tour-alola-global-2027
-DTSTAMP:20261202T205305Z
+DTSTAMP:20261204T003243Z
 SUMMARY:[Tour] Pokémon GO Tour：阿羅拉 - 全球 2027
-DESCRIPTION:開始時間 00:00，結束時間 23:59。\n\n英文原名：Po
+DESCRIPTION:開始時間 10:00，結束時間 18:00。\n\n英文原名：Po
  kémon GO Tour: Alola - Global 2027\n\nhttps://leekduck.com/events/pokemon
  -go-tour-alola-global-2027/
 URL:https://leekduck.com/events/pokemon-go-tour-alola-global-2027/
-IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/events-default-i
- mg.jpg
-DTSTART;TZID=Asia/Taipei:20270227T000000
-DTEND;TZID=Asia/Taipei:20270228T235959
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/article-images/2
+ 027/2027-02-27-pokemon-go-tour-alola-global-2027/pokemon-go-tour-alola-glo
+ bal-2027.jpg
+DTSTART;TZID=Asia/Taipei:20270227T100000
+DTEND;TZID=Asia/Taipei:20270228T180000
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:[Tour] Pokémon GO Tour：阿羅拉 - 全球 2027

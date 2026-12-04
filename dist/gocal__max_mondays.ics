@@ -20,14 +20,14 @@ END:VTIMEZONE
 BEGIN:VTIMEZONE
 TZID:UTC
 BEGIN:STANDARD
-DTSTART:20260307T205305Z
+DTSTART:20260309T003243Z
 TZOFFSETFROM:+0000
 TZOFFSETTO:+0000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:max-mondays-2026-12-07
-DTSTAMP:20261202T205305Z
+DTSTAMP:20261204T003243Z
 SUMMARY:[極巨一] 極巨星期一：極巨單首龍
 DESCRIPTION:開始時間 06:00，結束時間 21:00。\n\n英文原名：Dy
  namax Deino during Max Monday\n\nhttps://leekduck.com/events/max-mondays-2
@@ -45,7 +45,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:max-mondays-2026-12-14
-DTSTAMP:20261202T205305Z
+DTSTAMP:20261204T003243Z
 SUMMARY:[極巨一] 極巨星期一：極巨伊布
 DESCRIPTION:開始時間 06:00，結束時間 21:00。\n\n英文原名：Dy
  namax Eevee during Max Monday\n\nhttps://leekduck.com/events/max-mondays-2
@@ -63,7 +63,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:max-mondays-2026-12-21
-DTSTAMP:20261202T205305Z
+DTSTAMP:20261204T003243Z
 SUMMARY:[極巨一] 極巨星期一：極巨阿羅拉穿山鼠
 DESCRIPTION:開始時間 06:00，結束時間 21:00。\n\n英文原名：Dy
  namax Alolan Sandshrew during Max Monday\n\nhttps://leekduck.com/events/ma
@@ -81,7 +81,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:max-mondays-2026-12-28
-DTSTAMP:20261202T205305Z
+DTSTAMP:20261204T003243Z
 SUMMARY:[極巨一] 極巨星期一：極巨鯉魚王
 DESCRIPTION:開始時間 06:00，結束時間 21:00。\n\n英文原名：Dy
  namax Magikarp during Max Monday\n\nhttps://leekduck.com/events/max-monday
