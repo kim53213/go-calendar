@@ -20,31 +20,14 @@ END:VTIMEZONE
 BEGIN:VTIMEZONE
 TZID:UTC
 BEGIN:STANDARD
-DTSTART:20260314T103238Z
+DTSTART:20260315T135115Z
 TZOFFSETFROM:+0000
 TZOFFSETTO:+0000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:tropical-paradise-2026
-DTSTAMP:20261209T103238Z
-SUMMARY:[活動] Tropical Paradise
-DESCRIPTION:開始時間 10:00，結束時間 20:00。\n\n英文原名：Tr
- opical Paradise\n\nhttps://leekduck.com/events/tropical-paradise-2026/
-URL:https://leekduck.com/events/tropical-paradise-2026/
-IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/tropical-paradis
- e-2026.jpg
-DTSTART;VALUE=DATE:20261201
-DTEND;VALUE=DATE:20261208
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[活動] Tropical Paradise
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:pokemon-champions-celebration-event-2026
-DTSTAMP:20261209T103238Z
+DTSTAMP:20261210T135115Z
 SUMMARY:[活動] Pokémon Champions 慶典 Event 2026
 DESCRIPTION:開始時間 10:00，結束時間 20:00。\n\n英文原名：Po
  kémon Champions Celebration Event 2026\n\nhttps://leekduck.com/events/pok
@@ -63,7 +46,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-geminids-2026
-DTSTAMP:20261209T103238Z
+DTSTAMP:20261210T135115Z
 SUMMARY:[活動] 小隕星流星雨：雙子座 2026
 DESCRIPTION:開始時間 17:00，結束時間 23:59。\n\n英文原名：Mi
  nior Showers: Geminids 2026\n\nhttps://leekduck.com/events/minior-showers-
@@ -81,7 +64,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:chingling-hatch-day-2026
-DTSTAMP:20261209T103238Z
+DTSTAMP:20261210T135115Z
 SUMMARY:[活動] 孵化日：鈴鐺響
 DESCRIPTION:開始時間 11:00，結束時間 17:00。\n\n英文原名：Ch
  ingling Hatch Day\n\nhttps://leekduck.com/events/chingling-hatch-day-2026/
@@ -98,7 +81,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:winter-holiday-2026
-DTSTAMP:20261209T103238Z
+DTSTAMP:20261210T135115Z
 SUMMARY:[活動] 冬季假日 2026
 DESCRIPTION:開始時間 10:00，結束時間 20:00。\n\n英文原名：Wi
  nter Holiday 2026\n\nhttps://leekduck.com/events/winter-holiday-2026/
@@ -115,7 +98,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:new-years-2027
-DTSTAMP:20261209T103238Z
+DTSTAMP:20261210T135115Z
 SUMMARY:[活動] New Year's 2027
 DESCRIPTION:開始時間 10:00，結束時間 20:00。\n\n英文原名：Ne
  w Year's 2027\n\nhttps://leekduck.com/events/new-years-2027/
@@ -132,7 +115,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-eta-aquariids-2027
-DTSTAMP:20261209T103238Z
+DTSTAMP:20261210T135115Z
 SUMMARY:[活動] 小隕星流星雨：寶瓶座η 2027
 DESCRIPTION:開始時間 17:00，結束時間 23:59。\n\n英文原名：Mi
  nior Showers: Eta Aquariids 2027\n\nhttps://leekduck.com/events/minior-sho
@@ -150,7 +133,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-southern-delta-aquariids-2027
-DTSTAMP:20261209T103238Z
+DTSTAMP:20261210T135115Z
 SUMMARY:[活動] 小隕星流星雨：南寶瓶座δ 2027
 DESCRIPTION:開始時間 17:00，結束時間 23:59。\n\n英文原名：Mi
  nior Showers: Southern Delta Aquariids 2027\n\nhttps://leekduck.com/events
@@ -169,7 +152,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-perseids-2027
-DTSTAMP:20261209T103238Z
+DTSTAMP:20261210T135115Z
 SUMMARY:[活動] 小隕星流星雨：英仙座 2027
 DESCRIPTION:開始時間 17:00，結束時間 23:59。\n\n英文原名：Mi
  nior Showers: Perseids 2027\n\nhttps://leekduck.com/events/minior-showers-

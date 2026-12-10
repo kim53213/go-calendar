@@ -20,14 +20,14 @@ END:VTIMEZONE
 BEGIN:VTIMEZONE
 TZID:UTC
 BEGIN:STANDARD
-DTSTART:20260314T103238Z
+DTSTART:20260315T135115Z
 TZOFFSETFROM:+0000
 TZOFFSETTO:+0000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:pokemonspotlighthour2026-12-10
-DTSTAMP:20261209T103238Z
+DTSTAMP:20261210T135115Z
 SUMMARY:[聚焦時刻] 聚焦時刻：姆克兒
 DESCRIPTION:開始時間 18:00，結束時間 19:00。\n\n英文原名：St
  arly Spotlight Hour\n\nhttps://leekduck.com/events/pokemonspotlighthour202
@@ -45,7 +45,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2026-12-17
-DTSTAMP:20261209T103238Z
+DTSTAMP:20261210T135115Z
 SUMMARY:[聚焦時刻] 聚焦時刻：冰寶
 DESCRIPTION:開始時間 18:00，結束時間 19:00。\n\n英文原名：Be
  rgmite Spotlight Hour\n\nhttps://leekduck.com/events/pokemonspotlighthour2
@@ -63,7 +63,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2026-12-24
-DTSTAMP:20261209T103238Z
+DTSTAMP:20261210T135115Z
 SUMMARY:[聚焦時刻] 聚焦時刻：信使鳥
 DESCRIPTION:開始時間 18:00，結束時間 19:00。\n\n英文原名：De
  libird Spotlight Hour\n\nhttps://leekduck.com/events/pokemonspotlighthour2
@@ -81,7 +81,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2026-12-31
-DTSTAMP:20261209T103238Z
+DTSTAMP:20261210T135115Z
 SUMMARY:[聚焦時刻] 聚焦時刻：正電拍拍和負電拍拍
 DESCRIPTION:開始時間 18:00，結束時間 19:00。\n\n英文原名：Pl
  usle and Minun Spotlight Hour\n\nhttps://leekduck.com/events/pokemonspotli
