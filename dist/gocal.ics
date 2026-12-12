@@ -12,7 +12,7 @@ X-PUBLISHED-TTL:PT1440M
 BEGIN:VTIMEZONE
 TZID:Asia/Taipei
 BEGIN:STANDARD
-DTSTART:20260314T180000Z
+DTSTART:20260317T140000Z
 TZOFFSETFROM:+0800
 TZOFFSETTO:+0800
 END:STANDARD
@@ -20,88 +20,14 @@ END:VTIMEZONE
 BEGIN:VTIMEZONE
 TZID:UTC
 BEGIN:STANDARD
-DTSTART:20260316T142211Z
+DTSTART:20260317T141400Z
 TZOFFSETFROM:+0000
 TZOFFSETTO:+0000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:mega-slowbro-in-mega-raids-december-2026
-DTSTAMP:20261211T142211Z
-SUMMARY:[團體戰] 超級團體戰：超級呆殼獸
-DESCRIPTION:開始時間 06:00，結束時間 22:00。\n\n英文原名：Me
- ga Slowbro in Mega Raids\n\nhttps://leekduck.com/events/mega-slowbro-in-me
- ga-raids-december-2026/
-URL:https://leekduck.com/events/mega-slowbro-in-mega-raids-december-2026/
-IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/mega-default.jpg
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261209
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[團體戰] 超級團體戰：超級呆殼獸
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:regidrago-in-5-star-raid-battles-december-2026
-DTSTAMP:20261211T142211Z
-SUMMARY:[團體戰] 五星團體戰：雷吉鐸拉戈
-DESCRIPTION:開始時間 06:00，結束時間 22:00。\n\n英文原名：Re
- gidrago in 5-star Raid Battles\n\nhttps://leekduck.com/events/regidrago-in
- -5-star-raid-battles-december-2026/
-URL:https://leekduck.com/events/regidrago-in-5-star-raid-battles-december-2
- 026/
-IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/regidrago.jpg
-DTSTART;VALUE=DATE:20261202
-DTEND;VALUE=DATE:20261209
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[團體戰] 五星團體戰：雷吉鐸拉戈
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:raidhour20261209
-DTSTAMP:20261211T142211Z
-SUMMARY:[團體戰時間] 團體戰時間：拉帝亞斯、拉帝歐斯、
- 席多藍恩、勾帕路翁、代拉基翁、畢力吉翁、雷吉艾勒
- 奇、雷吉鐸拉戈
-DESCRIPTION:開始時間 18:00，結束時間 19:00。\n\n英文原名：La
- tias\, Latios\, Heatran\, Cobalion\, Terrakion\, Virizion\, Regieleki\, an
- d Regidrago Raid Hour\n\nhttps://leekduck.com/events/raidhour20261209/
-URL:https://leekduck.com/events/raidhour20261209/
-IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/raidhour.jpg
-DTSTART;TZID=Asia/Taipei:20261209T180000
-DTEND;TZID=Asia/Taipei:20261209T190000
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[團體戰時間] 團體戰時間：拉帝亞斯、拉帝歐斯
- 、席多藍恩、勾帕路翁、代拉基翁、畢力吉翁、雷吉艾
- 勒奇、雷吉鐸拉戈
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:pokemonspotlighthour2026-12-10
-DTSTAMP:20261211T142211Z
-SUMMARY:[聚焦時刻] 聚焦時刻：姆克兒
-DESCRIPTION:開始時間 18:00，結束時間 19:00。\n\n英文原名：St
- arly Spotlight Hour\n\nhttps://leekduck.com/events/pokemonspotlighthour202
- 6-12-10/
-URL:https://leekduck.com/events/pokemonspotlighthour2026-12-10/
-IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/pokemonspotlight
- hour.jpg
-DTSTART;TZID=Asia/Taipei:20261210T180000
-DTEND;TZID=Asia/Taipei:20261210T190000
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[聚焦時刻] 聚焦時刻：姆克兒
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:december-communityday2026
-DTSTAMP:20261211T142211Z
+DTSTAMP:20261212T141400Z
 SUMMARY:[社群日] 12月社群日 2026
 DESCRIPTION:開始時間 14:00，結束時間 17:00。\n\n英文原名：De
  cember Community Day 2026\n\nhttps://leekduck.com/events/december-communit
@@ -119,7 +45,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemon-champions-celebration-event-2026
-DTSTAMP:20261211T142211Z
+DTSTAMP:20261212T141400Z
 SUMMARY:[活動] Pokémon Champions 慶典 Event 2026
 DESCRIPTION:開始時間 10:00，結束時間 20:00。\n\n英文原名：Po
  kémon Champions Celebration Event 2026\n\nhttps://leekduck.com/events/pok
@@ -138,7 +64,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:max-mondays-2026-12-14
-DTSTAMP:20261211T142211Z
+DTSTAMP:20261212T141400Z
 SUMMARY:[極巨一] 極巨星期一：極巨伊布
 DESCRIPTION:開始時間 06:00，結束時間 21:00。\n\n英文原名：Dy
  namax Eevee during Max Monday\n\nhttps://leekduck.com/events/max-mondays-2
@@ -157,7 +83,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_great-league-mega-edition_mountain-cup-great-
  league-edition
-DTSTAMP:20261211T142211Z
+DTSTAMP:20261212T141400Z
 SUMMARY:[對戰聯盟] 超級聯盟：超級進化版和Mountain 盃：超
  級聯盟版｜Daydream Destinations
 DESCRIPTION:開始時間 05:00，結束時間 05:00。\n\n英文原名：Gr
@@ -179,7 +105,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mega-gengar-in-mega-raids-december-2026
-DTSTAMP:20261211T142211Z
+DTSTAMP:20261212T141400Z
 SUMMARY:[團體戰] 超級團體戰：超級耿鬼
 DESCRIPTION:開始時間 06:00，結束時間 22:00。\n\n英文原名：Me
  ga Gengar in Mega Raids\n\nhttps://leekduck.com/events/mega-gengar-in-mega
@@ -196,7 +122,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemon-champions-celebration-5-star-raid-battles-december-2026
-DTSTAMP:20261211T142211Z
+DTSTAMP:20261212T141400Z
 SUMMARY:[團體戰] Pokémon Champions 慶典 5-star 團體戰
 DESCRIPTION:開始時間 06:00，結束時間 22:00。\n\n英文原名：Po
  kémon Champions Celebration 5-star Raid Battles\n\nhttps://leekduck.com/e
@@ -215,7 +141,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20261216
-DTSTAMP:20261211T142211Z
+DTSTAMP:20261212T141400Z
 SUMMARY:[團體戰時間] 團體戰時間：鳳王
 DESCRIPTION:開始時間 18:00，結束時間 19:00。\n\n英文原名：Ho
  -Oh Raid Hour\n\nhttps://leekduck.com/events/raidhour20261216/
@@ -231,7 +157,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-geminids-2026
-DTSTAMP:20261211T142211Z
+DTSTAMP:20261212T141400Z
 SUMMARY:[活動] 小隕星流星雨：雙子座 2026
 DESCRIPTION:開始時間 17:00，結束時間 23:59。\n\n英文原名：Mi
  nior Showers: Geminids 2026\n\nhttps://leekduck.com/events/minior-showers-
@@ -249,7 +175,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2026-12-17
-DTSTAMP:20261211T142211Z
+DTSTAMP:20261212T141400Z
 SUMMARY:[聚焦時刻] 聚焦時刻：冰寶
 DESCRIPTION:開始時間 18:00，結束時間 19:00。\n\n英文原名：Be
  rgmite Spotlight Hour\n\nhttps://leekduck.com/events/pokemonspotlighthour2
@@ -267,7 +193,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:clone-special-raid-day-2026
-DTSTAMP:20261211T142211Z
+DTSTAMP:20261212T141400Z
 SUMMARY:[團體戰日] 團體戰日：Clone Special
 DESCRIPTION:開始時間 00:00，結束時間 23:59。\n\n英文原名：Cl
  one Special Raid Day\n\nhttps://leekduck.com/events/clone-special-raid-day
@@ -285,7 +211,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:choose-your-path-daydream-destinations-2026-12-15
-DTSTAMP:20261211T142211Z
+DTSTAMP:20261212T141400Z
 SUMMARY:[選擇道路] Choose Your Path：Daydream Destinations（12月 15
  、2026）
 DESCRIPTION:開始時間 10:00，結束時間 20:00。\n\n英文原名：Ch
@@ -306,7 +232,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:max-mondays-2026-12-21
-DTSTAMP:20261211T142211Z
+DTSTAMP:20261212T141400Z
 SUMMARY:[極巨一] 極巨星期一：極巨阿羅拉穿山鼠
 DESCRIPTION:開始時間 06:00，結束時間 21:00。\n\n英文原名：Dy
  namax Alolan Sandshrew during Max Monday\n\nhttps://leekduck.com/events/ma
@@ -325,7 +251,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_ultra-league-mega-edition_holiday-cup-great-l
  eague-edition
-DTSTAMP:20261211T142211Z
+DTSTAMP:20261212T141400Z
 SUMMARY:[對戰聯盟] 高級聯盟：超級進化版和假日盃：超級
  聯盟版｜Daydream Destinations
 DESCRIPTION:開始時間 05:00，結束時間 05:00。\n\n英文原名：Ul
@@ -347,7 +273,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ho-oh-in-5-star-raid-battles-december-2026
-DTSTAMP:20261211T142211Z
+DTSTAMP:20261212T141400Z
 SUMMARY:[團體戰] 五星團體戰：鳳王
 DESCRIPTION:開始時間 06:00，結束時間 22:00。\n\n英文原名：Ho
  -Oh in 5-star Raid Battles\n\nhttps://leekduck.com/events/ho-oh-in-5-star-
@@ -364,7 +290,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mega-skarmory-in-mega-raids-december-2026
-DTSTAMP:20261211T142211Z
+DTSTAMP:20261212T141400Z
 SUMMARY:[團體戰] 超級團體戰：超級盔甲鳥
 DESCRIPTION:開始時間 06:00，結束時間 22:00。\n\n英文原名：Me
  ga Skarmory in Mega Raids\n\nhttps://leekduck.com/events/mega-skarmory-in-
@@ -381,7 +307,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20261223
-DTSTAMP:20261211T142211Z
+DTSTAMP:20261212T141400Z
 SUMMARY:[團體戰時間] 團體戰時間：洛奇亞
 DESCRIPTION:開始時間 18:00，結束時間 19:00。\n\n英文原名：Lu
  gia Raid Hour\n\nhttps://leekduck.com/events/raidhour20261223/
@@ -397,7 +323,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2026-12-24
-DTSTAMP:20261211T142211Z
+DTSTAMP:20261212T141400Z
 SUMMARY:[聚焦時刻] 聚焦時刻：信使鳥
 DESCRIPTION:開始時間 18:00，結束時間 19:00。\n\n英文原名：De
  libird Spotlight Hour\n\nhttps://leekduck.com/events/pokemonspotlighthour2
@@ -415,7 +341,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:chingling-hatch-day-2026
-DTSTAMP:20261211T142211Z
+DTSTAMP:20261212T141400Z
 SUMMARY:[活動] 孵化日：鈴鐺響
 DESCRIPTION:開始時間 11:00，結束時間 17:00。\n\n英文原名：Ch
  ingling Hatch Day\n\nhttps://leekduck.com/events/chingling-hatch-day-2026/
@@ -432,7 +358,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:winter-holiday-2026
-DTSTAMP:20261211T142211Z
+DTSTAMP:20261212T141400Z
 SUMMARY:[活動] 冬季假日 2026
 DESCRIPTION:開始時間 10:00，結束時間 20:00。\n\n英文原名：Wi
  nter Holiday 2026\n\nhttps://leekduck.com/events/winter-holiday-2026/
@@ -449,7 +375,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:max-mondays-2026-12-28
-DTSTAMP:20261211T142211Z
+DTSTAMP:20261212T141400Z
 SUMMARY:[極巨一] 極巨星期一：極巨鯉魚王
 DESCRIPTION:開始時間 06:00，結束時間 21:00。\n\n英文原名：Dy
  namax Magikarp during Max Monday\n\nhttps://leekduck.com/events/max-monday
@@ -468,7 +394,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_master-league-mega-edition_holiday-cup-great-
  league-edition
-DTSTAMP:20261211T142211Z
+DTSTAMP:20261212T141400Z
 SUMMARY:[對戰聯盟] 大師聯盟：超級進化版和假日盃：超級
  聯盟版｜Daydream Destinations
 DESCRIPTION:開始時間 05:00，結束時間 05:00。\n\n英文原名：Ma
@@ -490,7 +416,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:lugia-in-5-star-raid-battles-december-2026
-DTSTAMP:20261211T142211Z
+DTSTAMP:20261212T141400Z
 SUMMARY:[團體戰] 五星團體戰：洛奇亞
 DESCRIPTION:開始時間 06:00，結束時間 22:00。\n\n英文原名：Lu
  gia in 5-star Raid Battles\n\nhttps://leekduck.com/events/lugia-in-5-star-
@@ -507,7 +433,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mega-glalie-in-mega-raids-december-2026
-DTSTAMP:20261211T142211Z
+DTSTAMP:20261212T141400Z
 SUMMARY:[團體戰] 超級團體戰：超級冰鬼護
 DESCRIPTION:開始時間 06:00，結束時間 22:00。\n\n英文原名：Me
  ga Glalie in Mega Raids\n\nhttps://leekduck.com/events/mega-glalie-in-mega
@@ -524,7 +450,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:raidhour20261230
-DTSTAMP:20261211T142211Z
+DTSTAMP:20261212T141400Z
 SUMMARY:[團體戰時間] 團體戰時間：龍捲雲（靈獸形態）、
  雷電雲（靈獸形態）、土地雲（靈獸形態）
 DESCRIPTION:開始時間 18:00，結束時間 19:00。\n\n英文原名：To
@@ -543,7 +469,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2026-12-31
-DTSTAMP:20261211T142211Z
+DTSTAMP:20261212T141400Z
 SUMMARY:[聚焦時刻] 聚焦時刻：正電拍拍和負電拍拍
 DESCRIPTION:開始時間 18:00，結束時間 19:00。\n\n英文原名：Pl
  usle and Minun Spotlight Hour\n\nhttps://leekduck.com/events/pokemonspotli
@@ -561,7 +487,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:duolingo-timed-research-2026
-DTSTAMP:20261211T142211Z
+DTSTAMP:20261212T141400Z
 SUMMARY:[限時調查] Pokémon GO和Duolingo 限時調查
 DESCRIPTION:開始時間 10:00，結束時間 23:59。\n\n英文原名：Po
  kémon GO and Duolingo Timed Research\n\nhttps://leekduck.com/events/duoli
@@ -580,7 +506,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:january-communitydayclassic2027
-DTSTAMP:20261211T142211Z
+DTSTAMP:20261212T141400Z
 SUMMARY:[社群日] 1月經典社群日
 DESCRIPTION:開始時間 14:00，結束時間 17:00。\n\n英文原名：Ja
  nuary Community Day Classic\n\nhttps://leekduck.com/events/january-communi
@@ -597,7 +523,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:new-years-2027
-DTSTAMP:20261211T142211Z
+DTSTAMP:20261212T141400Z
 SUMMARY:[活動] New Year's 2027
 DESCRIPTION:開始時間 10:00，結束時間 20:00。\n\n英文原名：Ne
  w Year's 2027\n\nhttps://leekduck.com/events/new-years-2027/
@@ -614,7 +540,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:go-pass-december-2026
-DTSTAMP:20261211T142211Z
+DTSTAMP:20261212T141400Z
 SUMMARY:[通行證] GO通行證：12月
 DESCRIPTION:開始時間 10:00，結束時間 10:00。\n\n英文原名：GO
   Pass: December\n\nhttps://leekduck.com/events/go-pass-december-2026/
@@ -632,7 +558,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-e
  dition_master-league-mega-edition-split-2
-DTSTAMP:20261211T142211Z
+DTSTAMP:20261212T141400Z
 SUMMARY:[對戰聯盟] 超級聯盟：超級進化版、高級聯盟：超
  級進化版、大師聯盟：超級進化版｜Daydream Destinations
 DESCRIPTION:開始時間 05:00，結束時間 05:00。\n\n英文原名：Gr
@@ -655,7 +581,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:shadow-dialga-in-shadow-raids-december-2026
-DTSTAMP:20261211T142211Z
+DTSTAMP:20261212T141400Z
 SUMMARY:[團體戰] 暗影團體戰：暗影帝牙盧卡
 DESCRIPTION:開始時間 06:00，結束時間 22:00。\n\n英文原名：Sh
  adow Dialga in Shadow Raids\n\nhttps://leekduck.com/events/shadow-dialga-i
@@ -673,7 +599,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mega-falinks-in-mega-raids-december-2026
-DTSTAMP:20261211T142211Z
+DTSTAMP:20261212T141400Z
 SUMMARY:[團體戰] 超級團體戰：超級列陣兵
 DESCRIPTION:開始時間 06:00，結束時間 22:00。\n\n英文原名：Me
  ga Falinks in Mega Raids\n\nhttps://leekduck.com/events/mega-falinks-in-me
@@ -691,7 +617,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:tornadus-thundurus-landorus-therian-formes-in-5-star-raid-battles-decem
  ber-2026
-DTSTAMP:20261211T142211Z
+DTSTAMP:20261212T141400Z
 SUMMARY:[團體戰] 五星團體戰：龍捲雲、雷電雲、土地雲（T
  herian Formes）
 DESCRIPTION:開始時間 06:00，結束時間 22:00。\n\n英文原名：To
@@ -713,7 +639,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:super-mega-raid-day-january-2027
-DTSTAMP:20261211T142211Z
+DTSTAMP:20261212T141400Z
 SUMMARY:[團體戰日] 超級進化團體戰日
 DESCRIPTION:開始時間 14:00，結束時間 17:00。\n\n英文原名：Su
  per Mega Raid Day\n\nhttps://leekduck.com/events/super-mega-raid-day-janua
@@ -732,7 +658,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_great-league-mega-edition_fighting-cup-great-
  league-edition
-DTSTAMP:20261211T142211Z
+DTSTAMP:20261212T141400Z
 SUMMARY:[對戰聯盟] 超級聯盟：超級進化版和Fighting 盃：超
  級聯盟版｜Daydream Destinations
 DESCRIPTION:開始時間 05:00，結束時間 05:00。\n\n英文原名：Gr
@@ -754,7 +680,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemon-x-adidas-2026
-DTSTAMP:20261211T142211Z
+DTSTAMP:20261212T141400Z
 SUMMARY:[調查] adidas × Pokémon 限時調查
 DESCRIPTION:開始時間 10:00，結束時間 20:00。\n\n英文原名：ad
  idas × Pokémon Timed Research\n\nhttps://leekduck.com/events/pokemon-x-a
@@ -772,7 +698,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:january-communityday2027
-DTSTAMP:20261211T142211Z
+DTSTAMP:20261212T141400Z
 SUMMARY:[社群日] 1月社群日
 DESCRIPTION:開始時間 14:00，結束時間 17:00。\n\n英文原名：Ja
  nuary Community Day\n\nhttps://leekduck.com/events/january-communityday202
@@ -789,7 +715,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:choose-your-path-daydream-destinations-2027-01-12
-DTSTAMP:20261211T142211Z
+DTSTAMP:20261212T141400Z
 SUMMARY:[選擇道路] Choose Your Path：Daydream Destinations（1月 12
  、2027）
 DESCRIPTION:開始時間 10:00，結束時間 20:00。\n\n英文原名：Ch
@@ -811,7 +737,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_ultra-league-mega-edition_jungle-cup-great-le
  ague-edition
-DTSTAMP:20261211T142211Z
+DTSTAMP:20261212T141400Z
 SUMMARY:[對戰聯盟] 高級聯盟：超級進化版和Jungle 盃：超級
  聯盟版｜Daydream Destinations
 DESCRIPTION:開始時間 05:00，結束時間 05:00。\n\n英文原名：Ul
@@ -833,7 +759,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:max-battle-day-january-2027
-DTSTAMP:20261211T142211Z
+DTSTAMP:20261212T141400Z
 SUMMARY:[極巨對戰] 極巨對戰日
 DESCRIPTION:開始時間 14:00，結束時間 17:00。\n\n英文原名：Ma
  x Battle Day\n\nhttps://leekduck.com/events/max-battle-day-january-2027/
@@ -850,7 +776,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_master-league-mega-edition_master-league
-DTSTAMP:20261211T142211Z
+DTSTAMP:20261212T141400Z
 SUMMARY:[對戰聯盟] 大師聯盟：超級進化版和大師聯盟｜Dayd
  ream Destinations
 DESCRIPTION:開始時間 05:00，結束時間 05:00。\n\n英文原名：Ma
@@ -872,7 +798,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:super-mega-raid-day-january-30-2027
-DTSTAMP:20261211T142211Z
+DTSTAMP:20261212T141400Z
 SUMMARY:[團體戰日] 超級進化團體戰日
 DESCRIPTION:開始時間 14:00，結束時間 17:00。\n\n英文原名：Su
  per Mega Raid Day\n\nhttps://leekduck.com/events/super-mega-raid-day-janua
@@ -890,7 +816,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:choose-your-path-daydream-destinations-2027-01-26
-DTSTAMP:20261211T142211Z
+DTSTAMP:20261212T141400Z
 SUMMARY:[選擇道路] Choose Your Path：Daydream Destinations（1月 26
  、2027）
 DESCRIPTION:開始時間 10:00，結束時間 20:00。\n\n英文原名：Ch
@@ -912,7 +838,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-e
  dition_master-league-mega-edition-split-3
-DTSTAMP:20261211T142211Z
+DTSTAMP:20261212T141400Z
 SUMMARY:[對戰聯盟] 超級聯盟：超級進化版、高級聯盟：超
  級進化版、大師聯盟：超級進化版｜Daydream Destinations
 DESCRIPTION:開始時間 05:00，結束時間 05:00。\n\n英文原名：Gr
@@ -935,7 +861,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:february-communityday2027
-DTSTAMP:20261211T142211Z
+DTSTAMP:20261212T141400Z
 SUMMARY:[社群日] 2月社群日
 DESCRIPTION:開始時間 14:00，結束時間 17:00。\n\n英文原名：Fe
  bruary Community Day\n\nhttps://leekduck.com/events/february-communityday2
@@ -952,7 +878,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_great-league-mega-edition_master-league
-DTSTAMP:20261211T142211Z
+DTSTAMP:20261212T141400Z
 SUMMARY:[對戰聯盟] 超級聯盟：超級進化版和大師聯盟｜Dayd
  ream Destinations
 DESCRIPTION:開始時間 05:00，結束時間 05:00。\n\n英文原名：Gr
@@ -974,7 +900,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:raid-day-february-2027
-DTSTAMP:20261211T142211Z
+DTSTAMP:20261212T141400Z
 SUMMARY:[團體戰日] 團體戰日
 DESCRIPTION:開始時間 14:00，結束時間 17:00。\n\n英文原名：Ra
  id Day\n\nhttps://leekduck.com/events/raid-day-february-2027/
@@ -992,7 +918,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_ultra-league-mega-edition_love-cup-great-leag
  ue-edition_2027-go-euic-cup
-DTSTAMP:20261211T142211Z
+DTSTAMP:20261212T141400Z
 SUMMARY:[對戰聯盟] 高級聯盟：超級進化版、愛心盃：超級
  聯盟版、2027 GO EUIC 盃｜Daydream Destinations
 DESCRIPTION:開始時間 05:00，結束時間 05:00。\n\n英文原名：Ul
@@ -1015,7 +941,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemon-go-tour-alola-kaohsiung-2027
-DTSTAMP:20261211T142211Z
+DTSTAMP:20261212T141400Z
 SUMMARY:[Tour] Pokémon GO Tour：阿羅拉 - 高雄 2027
 DESCRIPTION:開始時間 09:00，結束時間 17:00。\n\n英文原名：Po
  kémon GO Tour: Alola - Kaohsiung 2027\n\nhttps://leekduck.com/events/poke
@@ -1034,7 +960,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ultra-night-pokemon-go-tour-alola-kaohsiung-2027
-DTSTAMP:20261211T142211Z
+DTSTAMP:20261212T141400Z
 SUMMARY:[Tour] Ultra Night at Pokémon GO Tour：阿羅拉 - 高雄 2027
 DESCRIPTION:開始時間 17:00，結束時間 19:00。\n\n英文原名：Ul
  tra Night at Pokémon GO Tour: Alola - Kaohsiung 2027\n\nhttps://leekduck.
@@ -1055,7 +981,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemon-go-tour-alola-los-angeles-2027
-DTSTAMP:20261211T142211Z
+DTSTAMP:20261212T141400Z
 SUMMARY:[Tour] Pokémon GO Tour：阿羅拉 - 洛杉磯 2027
 DESCRIPTION:開始時間 01:00，結束時間 09:00。\n\n英文原名：Po
  kémon GO Tour: Alola - Los Angeles 2027\n\nhttps://leekduck.com/events/po
@@ -1074,7 +1000,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:choose-your-path-daydream-destinations-2027-02-16
-DTSTAMP:20261211T142211Z
+DTSTAMP:20261212T141400Z
 SUMMARY:[選擇道路] Choose Your Path：Daydream Destinations（2月 16
  、2027）
 DESCRIPTION:開始時間 10:00，結束時間 20:00。\n\n英文原名：Ch
@@ -1095,7 +1021,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ultra-night-pokemon-go-tour-alola-los-angeles-2027
-DTSTAMP:20261211T142211Z
+DTSTAMP:20261212T141400Z
 SUMMARY:[Tour] Ultra Night at Pokémon GO Tour：阿羅拉 - 洛杉磯 2027
 DESCRIPTION:開始時間 10:00，結束時間 12:00。\n\n英文原名：Ul
  tra Night at Pokémon GO Tour: Alola - Los Angeles 2027\n\nhttps://leekduc
@@ -1117,7 +1043,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_master-league-mega-edition_mega-catch-cup-gre
  at-league-edition_2027-go-euic-cup
-DTSTAMP:20261211T142211Z
+DTSTAMP:20261212T141400Z
 SUMMARY:[對戰聯盟] 大師聯盟：超級進化版、超級捕捉盃：
  超級聯盟版、2027 GO EUIC 盃｜Daydream Destinations
 DESCRIPTION:開始時間 05:00，結束時間 05:00。\n\n英文原名：Ma
@@ -1140,7 +1066,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemon-go-tour-alola-global-2027
-DTSTAMP:20261211T142211Z
+DTSTAMP:20261212T141400Z
 SUMMARY:[Tour] Pokémon GO Tour：阿羅拉 - 全球 2027
 DESCRIPTION:開始時間 10:00，結束時間 18:00。\n\n英文原名：Po
  kémon GO Tour: Alola - Global 2027\n\nhttps://leekduck.com/events/pokemon
@@ -1159,7 +1085,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:season-25-daydream-destinations
-DTSTAMP:20261211T142211Z
+DTSTAMP:20261212T141400Z
 SUMMARY:[季節] Daydream Destinations
 DESCRIPTION:開始時間 10:00，結束時間 10:00。\n\n英文原名：Da
  ydream Destinations\n\nhttps://leekduck.com/events/season-25-daydream-dest
@@ -1179,7 +1105,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:gbl-daydream-destinations_great-league-mega-edition_ultra-league-mega-e
  dition_master-league-mega-edition_mega-catch-cup-great-league-edition
-DTSTAMP:20261211T142211Z
+DTSTAMP:20261212T141400Z
 SUMMARY:[對戰聯盟] 超級聯盟：超級進化版、高級聯盟：超
  級進化版、大師聯盟：超級進化版、超級捕捉盃：超級
  聯盟版｜Daydream Destinations
@@ -1206,7 +1132,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-eta-aquariids-2027
-DTSTAMP:20261211T142211Z
+DTSTAMP:20261212T141400Z
 SUMMARY:[活動] 小隕星流星雨：寶瓶座η 2027
 DESCRIPTION:開始時間 17:00，結束時間 23:59。\n\n英文原名：Mi
  nior Showers: Eta Aquariids 2027\n\nhttps://leekduck.com/events/minior-sho
@@ -1224,7 +1150,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-southern-delta-aquariids-2027
-DTSTAMP:20261211T142211Z
+DTSTAMP:20261212T141400Z
 SUMMARY:[活動] 小隕星流星雨：南寶瓶座δ 2027
 DESCRIPTION:開始時間 17:00，結束時間 23:59。\n\n英文原名：Mi
  nior Showers: Southern Delta Aquariids 2027\n\nhttps://leekduck.com/events
@@ -1243,7 +1169,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-perseids-2027
-DTSTAMP:20261211T142211Z
+DTSTAMP:20261212T141400Z
 SUMMARY:[活動] 小隕星流星雨：英仙座 2027
 DESCRIPTION:開始時間 17:00，結束時間 23:59。\n\n英文原名：Mi
  nior Showers: Perseids 2027\n\nhttps://leekduck.com/events/minior-showers-
