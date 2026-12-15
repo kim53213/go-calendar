@@ -12,7 +12,7 @@ X-PUBLISHED-TTL:PT1440M
 BEGIN:VTIMEZONE
 TZID:Asia/Taipei
 BEGIN:STANDARD
-DTSTART:20260317T140000Z
+DTSTART:20260407T140000Z
 TZOFFSETFROM:+0800
 TZOFFSETTO:+0800
 END:STANDARD
@@ -20,49 +20,33 @@ END:VTIMEZONE
 BEGIN:VTIMEZONE
 TZID:UTC
 BEGIN:STANDARD
-DTSTART:20260319T131707Z
+DTSTART:20260320T190201Z
 TZOFFSETFROM:+0000
 TZOFFSETTO:+0000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:december-communityday2026
-DTSTAMP:20261214T131707Z
-SUMMARY:[社群日] 12月社群日 2026
-DESCRIPTION:開始時間 14:00，結束時間 17:00。\n\n英文原名：De
- cember Community Day 2026\n\nhttps://leekduck.com/events/december-communit
- yday2026/
-URL:https://leekduck.com/events/december-communityday2026/
-IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/article-images/2
- 026/2026-12-12-december-communityday2026/december-2026-community-day.jpg
-DTSTART;TZID=Asia/Taipei:20261212T140000
-DTEND;TZID=Asia/Taipei:20261213T170000
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[社群日] 12月社群日 2026
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:january-communitydayclassic2027
-DTSTAMP:20261214T131707Z
-SUMMARY:[社群日] 1月經典社群日
-DESCRIPTION:開始時間 14:00，結束時間 17:00。\n\n英文原名：Ja
- nuary Community Day Classic\n\nhttps://leekduck.com/events/january-communi
+DTSTAMP:20261215T190201Z
+SUMMARY:[社群日] 木守宮經典社群日
+DESCRIPTION:開始時間 14:00，結束時間 17:00。\n\n英文原名：Tr
+ eecko Community Day Classic\n\nhttps://leekduck.com/events/january-communi
  tydayclassic2027/
 URL:https://leekduck.com/events/january-communitydayclassic2027/
-IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/cd-default.jpg
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/article-images/2
+ 027/2027-01-02-january-communitydayclassic2027/treecko-community-day-class
+ ic.jpg
 DTSTART;TZID=Asia/Taipei:20270102T140000
 DTEND;TZID=Asia/Taipei:20270102T170000
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[社群日] 1月經典社群日
+DESCRIPTION:[社群日] 木守宮經典社群日
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:january-communityday2027
-DTSTAMP:20261214T131707Z
+DTSTAMP:20261215T190201Z
 SUMMARY:[社群日] 1月社群日
 DESCRIPTION:開始時間 14:00，結束時間 17:00。\n\n英文原名：Ja
  nuary Community Day\n\nhttps://leekduck.com/events/january-communityday202
@@ -79,7 +63,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:february-communityday2027
-DTSTAMP:20261214T131707Z
+DTSTAMP:20261215T190201Z
 SUMMARY:[社群日] 2月社群日
 DESCRIPTION:開始時間 14:00，結束時間 17:00。\n\n英文原名：Fe
  bruary Community Day\n\nhttps://leekduck.com/events/february-communityday2
