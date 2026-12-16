@@ -20,14 +20,14 @@ END:VTIMEZONE
 BEGIN:VTIMEZONE
 TZID:UTC
 BEGIN:STANDARD
-DTSTART:20260320T190201Z
+DTSTART:20260321T112632Z
 TZOFFSETFROM:+0000
 TZOFFSETTO:+0000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:january-communitydayclassic2027
-DTSTAMP:20261215T190201Z
+DTSTAMP:20261216T112632Z
 SUMMARY:[社群日] 木守宮經典社群日
 DESCRIPTION:開始時間 14:00，結束時間 17:00。\n\n英文原名：Tr
  eecko Community Day Classic\n\nhttps://leekduck.com/events/january-communi
@@ -46,24 +46,25 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:january-communityday2027
-DTSTAMP:20261215T190201Z
-SUMMARY:[社群日] 1月社群日
-DESCRIPTION:開始時間 14:00，結束時間 17:00。\n\n英文原名：Ja
- nuary Community Day\n\nhttps://leekduck.com/events/january-communityday202
- 7/
+DTSTAMP:20261216T112632Z
+SUMMARY:[社群日] 炭小侍社群日
+DESCRIPTION:開始時間 14:00，結束時間 17:00。\n\n英文原名：Ch
+ arcadet Community Day\n\nhttps://leekduck.com/events/january-communityday2
+ 027/
 URL:https://leekduck.com/events/january-communityday2027/
-IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/cd-default.jpg
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/article-images/2
+ 027/2027-01-16-january-communityday2027/charcadet-community-day.jpg
 DTSTART;TZID=Asia/Taipei:20270116T140000
 DTEND;TZID=Asia/Taipei:20270116T170000
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:[社群日] 1月社群日
+DESCRIPTION:[社群日] 炭小侍社群日
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:february-communityday2027
-DTSTAMP:20261215T190201Z
+DTSTAMP:20261216T112632Z
 SUMMARY:[社群日] 2月社群日
 DESCRIPTION:開始時間 14:00，結束時間 17:00。\n\n英文原名：Fe
  bruary Community Day\n\nhttps://leekduck.com/events/february-communityday2

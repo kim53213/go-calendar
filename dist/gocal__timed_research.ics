@@ -10,8 +10,26 @@ X-WR-CALDESC:所有 Pokémon GO「限時調查」活動，以你的當地
 REFRESH-INTERVAL;VALUE=DURATION:PT1440M
 X-PUBLISHED-TTL:PT1440M
 BEGIN:VEVENT
+UID:holiday-gift-timed-research
+DTSTAMP:20261216T112632Z
+SUMMARY:[限時調查] 假日 Gift 限時調查
+DESCRIPTION:開始時間 00:00，結束時間 20:00。\n\n英文原名：Ho
+ liday Gift Timed Research\n\nhttps://leekduck.com/events/holiday-gift-time
+ d-research/
+URL:https://leekduck.com/events/holiday-gift-timed-research/
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/winter-timed-res
+ earch.jpg
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261229
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[限時調查] 假日 Gift 限時調查
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:duolingo-timed-research-2026
-DTSTAMP:20261215T190201Z
+DTSTAMP:20261216T112632Z
 SUMMARY:[限時調查] Pokémon GO和Duolingo 限時調查
 DESCRIPTION:開始時間 10:00，結束時間 23:59。\n\n英文原名：Po
  kémon GO and Duolingo Timed Research\n\nhttps://leekduck.com/events/duoli
@@ -25,6 +43,23 @@ DTEND;VALUE=DATE:20270101
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:[限時調查] Pokémon GO和Duolingo 限時調查
+TRIGGER:-PT15M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:earn-xp-every-day
+DTSTAMP:20261216T112632Z
+SUMMARY:[限時調查] Earn XP Every Day
+DESCRIPTION:開始時間 10:00，結束時間 10:00。\n\n英文原名：Ea
+ rn XP Every Day\n\nhttps://leekduck.com/events/earn-xp-every-day/
+URL:https://leekduck.com/events/earn-xp-every-day/
+IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/winter-timed-res
+ earch.jpg
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20270104
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:[限時調查] Earn XP Every Day
 TRIGGER:-PT15M
 END:VALARM
 END:VEVENT
