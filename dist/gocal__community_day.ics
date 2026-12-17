@@ -20,14 +20,14 @@ END:VTIMEZONE
 BEGIN:VTIMEZONE
 TZID:UTC
 BEGIN:STANDARD
-DTSTART:20260321T112632Z
+DTSTART:20260322T051446Z
 TZOFFSETFROM:+0000
 TZOFFSETTO:+0000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:january-communitydayclassic2027
-DTSTAMP:20261216T112632Z
+DTSTAMP:20261217T051446Z
 SUMMARY:[社群日] 木守宮經典社群日
 DESCRIPTION:開始時間 14:00，結束時間 17:00。\n\n英文原名：Tr
  eecko Community Day Classic\n\nhttps://leekduck.com/events/january-communi
@@ -46,7 +46,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:january-communityday2027
-DTSTAMP:20261216T112632Z
+DTSTAMP:20261217T051446Z
 SUMMARY:[社群日] 炭小侍社群日
 DESCRIPTION:開始時間 14:00，結束時間 17:00。\n\n英文原名：Ch
  arcadet Community Day\n\nhttps://leekduck.com/events/january-communityday2
@@ -64,7 +64,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:february-communityday2027
-DTSTAMP:20261216T112632Z
+DTSTAMP:20261217T051446Z
 SUMMARY:[社群日] 2月社群日
 DESCRIPTION:開始時間 14:00，結束時間 17:00。\n\n英文原名：Fe
  bruary Community Day\n\nhttps://leekduck.com/events/february-communityday2
