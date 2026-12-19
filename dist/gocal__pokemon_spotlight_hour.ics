@@ -12,7 +12,7 @@ X-PUBLISHED-TTL:PT1440M
 BEGIN:VTIMEZONE
 TZID:Asia/Taipei
 BEGIN:STANDARD
-DTSTART:20260322T180000Z
+DTSTART:20260329T180000Z
 TZOFFSETFROM:+0800
 TZOFFSETTO:+0800
 END:STANDARD
@@ -20,32 +20,14 @@ END:VTIMEZONE
 BEGIN:VTIMEZONE
 TZID:UTC
 BEGIN:STANDARD
-DTSTART:20260323T044139Z
+DTSTART:20260324T043407Z
 TZOFFSETFROM:+0000
 TZOFFSETTO:+0000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:pokemonspotlighthour2026-12-17
-DTSTAMP:20261218T044139Z
-SUMMARY:[聚焦時刻] 聚焦時刻：冰寶
-DESCRIPTION:開始時間 18:00，結束時間 19:00。\n\n英文原名：Be
- rgmite Spotlight Hour\n\nhttps://leekduck.com/events/pokemonspotlighthour2
- 026-12-17/
-URL:https://leekduck.com/events/pokemonspotlighthour2026-12-17/
-IMAGE;VALUE=URI:https://cdn.leekduck.com/assets/img/events/pokemonspotlight
- hour.jpg
-DTSTART;TZID=Asia/Taipei:20261217T180000
-DTEND;TZID=Asia/Taipei:20261217T190000
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:[聚焦時刻] 聚焦時刻：冰寶
-TRIGGER:-PT15M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:pokemonspotlighthour2026-12-24
-DTSTAMP:20261218T044139Z
+DTSTAMP:20261219T043407Z
 SUMMARY:[聚焦時刻] 聚焦時刻：信使鳥
 DESCRIPTION:開始時間 18:00，結束時間 19:00。\n\n英文原名：De
  libird Spotlight Hour\n\nhttps://leekduck.com/events/pokemonspotlighthour2
@@ -63,7 +45,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2026-12-31
-DTSTAMP:20261218T044139Z
+DTSTAMP:20261219T043407Z
 SUMMARY:[聚焦時刻] 聚焦時刻：正電拍拍和負電拍拍
 DESCRIPTION:開始時間 18:00，結束時間 19:00。\n\n英文原名：Pl
  usle and Minun Spotlight Hour\n\nhttps://leekduck.com/events/pokemonspotli
@@ -81,7 +63,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2027-01-07
-DTSTAMP:20261218T044139Z
+DTSTAMP:20261219T043407Z
 SUMMARY:[聚焦時刻] 聚焦時刻：腕力
 DESCRIPTION:開始時間 18:00，結束時間 19:00。\n\n英文原名：Ma
  chop Spotlight Hour\n\nhttps://leekduck.com/events/pokemonspotlighthour202
@@ -99,7 +81,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2027-01-14
-DTSTAMP:20261218T044139Z
+DTSTAMP:20261219T043407Z
 SUMMARY:[聚焦時刻] 聚焦時刻：蘑蘑菇
 DESCRIPTION:開始時間 18:00，結束時間 19:00。\n\n英文原名：Sh
  roomish Spotlight Hour\n\nhttps://leekduck.com/events/pokemonspotlighthour
@@ -117,7 +99,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2027-01-21
-DTSTAMP:20261218T044139Z
+DTSTAMP:20261219T043407Z
 SUMMARY:[聚焦時刻] 聚焦時刻：角金魚、鐵炮魚、螢光魚
 DESCRIPTION:開始時間 18:00，結束時間 19:00。\n\n英文原名：Go
  ldeen\, Remoraid\, and Finneon Spotlight Hour\n\nhttps://leekduck.com/even
@@ -135,7 +117,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:pokemonspotlighthour2027-01-28
-DTSTAMP:20261218T044139Z
+DTSTAMP:20261219T043407Z
 SUMMARY:[聚焦時刻] 聚焦時刻：臭鼬噗
 DESCRIPTION:開始時間 18:00，結束時間 19:00。\n\n英文原名：St
  unky Spotlight Hour\n\nhttps://leekduck.com/events/pokemonspotlighthour202
