@@ -20,14 +20,14 @@ END:VTIMEZONE
 BEGIN:VTIMEZONE
 TZID:UTC
 BEGIN:STANDARD
-DTSTART:20260330T051620Z
+DTSTART:20260331T051451Z
 TZOFFSETFROM:+0000
 TZOFFSETTO:+0000
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:max-mondays-2026-12-28
-DTSTAMP:20261225T051620Z
+DTSTAMP:20261226T051451Z
 SUMMARY:[極巨一] 極巨星期一：極巨鯉魚王
 DESCRIPTION:開始時間 06:00，結束時間 21:00。\n\n英文原名：Dy
  namax Magikarp during Max Monday\n\nhttps://leekduck.com/events/max-monday
@@ -45,7 +45,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:max-mondays-2027-01-04
-DTSTAMP:20261225T051620Z
+DTSTAMP:20261226T051451Z
 SUMMARY:[極巨一] 極巨星期一：極巨石丸子
 DESCRIPTION:開始時間 06:00，結束時間 21:00。\n\n英文原名：Dy
  namax Roggenrola during Max Monday\n\nhttps://leekduck.com/events/max-mond
@@ -63,7 +63,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:max-mondays-2027-01-11
-DTSTAMP:20261225T051620Z
+DTSTAMP:20261226T051451Z
 SUMMARY:[極巨一] 極巨星期一：極巨呆呆獸
 DESCRIPTION:開始時間 06:00，結束時間 21:00。\n\n英文原名：Dy
  namax Slowpoke during Max Monday\n\nhttps://leekduck.com/events/max-monday
@@ -81,7 +81,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:max-mondays-2027-01-18
-DTSTAMP:20261225T051620Z
+DTSTAMP:20261226T051451Z
 SUMMARY:[極巨一] 極巨星期一：極巨好壞星
 DESCRIPTION:開始時間 06:00，結束時間 21:00。\n\n英文原名：Dy
  namax Mareanie during Max Monday\n\nhttps://leekduck.com/events/max-monday
@@ -99,7 +99,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:max-mondays-2027-01-25
-DTSTAMP:20261225T051620Z
+DTSTAMP:20261226T051451Z
 SUMMARY:[極巨一] 極巨星期一：極巨大顎蟻
 DESCRIPTION:開始時間 06:00，結束時間 21:00。\n\n英文原名：Dy
  namax Trapinch during Max Monday\n\nhttps://leekduck.com/events/max-monday
