@@ -11,7 +11,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1440M
 X-PUBLISHED-TTL:PT1440M
 BEGIN:VEVENT
 UID:new-years-2027
-DTSTAMP:20261230T053932Z
+DTSTAMP:20261231T054111Z
 SUMMARY:[活動] New Year's 2027
 DESCRIPTION:開始時間 10:00，結束時間 20:00。\n\n英文原名：Ne
  w Year's 2027\n\nhttps://leekduck.com/events/new-years-2027/
@@ -28,7 +28,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:winter-marathon-warming-up-2027
-DTSTAMP:20261230T053932Z
+DTSTAMP:20261231T054111Z
 SUMMARY:[活動] 冬季馬拉松：Warming Up
 DESCRIPTION:開始時間 10:00，結束時間 20:00。\n\n英文原名：Wi
  nter Marathon: Warming Up\n\nhttps://leekduck.com/events/winter-marathon-w
@@ -47,7 +47,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gone-fishing-2027
-DTSTAMP:20261230T053932Z
+DTSTAMP:20261231T054111Z
 SUMMARY:[活動] Gone Fishing
 DESCRIPTION:開始時間 10:00，結束時間 20:00。\n\n英文原名：Go
  ne Fishing\n\nhttps://leekduck.com/events/gone-fishing-2027/
@@ -64,7 +64,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-eta-aquariids-2027
-DTSTAMP:20261230T053932Z
+DTSTAMP:20261231T054111Z
 SUMMARY:[活動] 小隕星流星雨：寶瓶座η 2027
 DESCRIPTION:開始時間 17:00，結束時間 23:59。\n\n英文原名：Mi
  nior Showers: Eta Aquariids 2027\n\nhttps://leekduck.com/events/minior-sho
@@ -82,7 +82,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-southern-delta-aquariids-2027
-DTSTAMP:20261230T053932Z
+DTSTAMP:20261231T054111Z
 SUMMARY:[活動] 小隕星流星雨：南寶瓶座δ 2027
 DESCRIPTION:開始時間 17:00，結束時間 23:59。\n\n英文原名：Mi
  nior Showers: Southern Delta Aquariids 2027\n\nhttps://leekduck.com/events
@@ -101,7 +101,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:minior-showers-perseids-2027
-DTSTAMP:20261230T053932Z
+DTSTAMP:20261231T054111Z
 SUMMARY:[活動] 小隕星流星雨：英仙座 2027
 DESCRIPTION:開始時間 17:00，結束時間 23:59。\n\n英文原名：Mi
  nior Showers: Perseids 2027\n\nhttps://leekduck.com/events/minior-showers-
